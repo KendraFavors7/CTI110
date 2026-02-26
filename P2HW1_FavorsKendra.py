@@ -1,7 +1,7 @@
 # Kendra Favors
-# 02/15/2026
-# P1HW2 - Travel Budget Calculator
-# This program calculates total travel expenses and the remaining budget
+# 02/26/2026
+# P2HW1
+# Formatting width in f strings
 # based on user input.
 """
 Pseudocode (Program Logic):
@@ -29,11 +29,13 @@ total_expenses = gas + accommodation + food
 # Calculate remaining budget
 remaining_balance = budget - total_expenses
 # Display results
-print("\n------ Travel Expenses ------")
-print("Location:", destination)
-print("Initial Budget: $", format(budget, ".2f"))
-print("Gas: $", format(gas, ".2f"))
-print("Accommodation: $", format(accommodation, ".2f"))
-print("Food: $", format(food, ".2f"))
-print("\nTotal Expenses: $", format(total_expenses, ".2f"))
-print("Remaining Balance: $", format(remaining_balance, ".2f"))
+print("------ Travel Expenses ------")
+print(f"{"Location:":<20} {destination:<10}")
+print(f"{"Initial Budget:":<20} {f"${budget:,.2f}":<10}")
+print(f"{"Gas:":<20} {f"${gas:.2f}":<10}")
+print(f"{"Accommodation:":<20} {f"${accommodation:.2f}":<10}")
+print(f"{"Food:":<20} {f"${food:.2f}":<10}")
+print(f"{"Total Expenses:":<20} {f"${total_expenses:,.2f}":<10}")
+print("-----------------------------")
+print()
+print(f"{"Remaining Balance:":<20} {f"${remaining_balance:,.2f}":<10}")
